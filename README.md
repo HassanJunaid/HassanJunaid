@@ -246,21 +246,25 @@ Known for delivering **clean, maintainable work** and aligning seamlessly with l
   <br>
   <table>
     <tr>
-      <td width="50%" valign="top">
-        <p><img src="https://img.shields.io/badge/03/2026-05/2026-a855f7?style=flat-square"> HEC GENERATIVE AI TRAINING (Pak Angels)</p>
-        <p><img src="https://img.shields.io/badge/08/2025-09/2025-a855f7?style=flat-square"> DEVELOPING AI APPLICATIONS WITH PYTHON AND FLASK (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/04/2025-07/2025-a855f7?style=flat-square"> PYTHON FOR DATA SCIENCE, AI & DEVELOPMENT (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/01/2025-02/2025-a855f7?style=flat-square"> HANDS-ON INTRODUCTION TO LINUX COMMANDS AND SHELL SCRIPTING (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/01/2025-01/2025-a855f7?style=flat-square"> GETTING STARTED WITH GIT AND GITHUB (Coursera)</p>
-      </td>
-      <td width="50%" valign="top">
-        <p><img src="https://img.shields.io/badge/12/2024-01/2025-a855f7?style=flat-square"> INTRODUCTION TO SOFTWARE ENGINEERING (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/09/2024-10/2024-a855f7?style=flat-square"> INTRODUCTION TO AGILE DEVELOPMENT AND SCRUM (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/08/2024-09/2024-a855f7?style=flat-square"> INTRODUCTION TO CLOUD COMPUTING (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/05/2024-06/2024-a855f7?style=flat-square"> INTRODUCTION TO DEVOPS (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/08/2023-09/2023-a855f7?style=flat-square"> FOUNDATIONS OF USER EXPERIENCE (UX) DESIGN (Coursera)</p>
-        <p><img src="https://img.shields.io/badge/03/2023-04/2023-a855f7?style=flat-square"> BECOME A WORDPRESS DEVELOPER (Udemy)</p>
-      </td>
+      <table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/03/2026-05/2026-a855f7?style=flat-square"> HEC GENERATIVE AI TRAINING (Pak Angels)</p>
+      <p><img src="https://img.shields.io/badge/08/2025-09/2025-a855f7?style=flat-square"> DEVELOPING AI APPLICATIONS WITH PYTHON AND FLASK (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/04/2025-07/2025-a855f7?style=flat-square"> PYTHON FOR DATA SCIENCE, AI & DEVELOPMENT (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/01/2025-02/2025-a855f7?style=flat-square"> HANDS-ON INTRODUCTION TO LINUX COMMANDS AND SHELL SCRIPTING (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/01/2025-01/2025-a855f7?style=flat-square"> GETTING STARTED WITH GIT AND GITHUB (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/12/2024-01/2025-a855f7?style=flat-square"> INTRODUCTION TO SOFTWARE ENGINEERING (Coursera)</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/09/2024-10/2024-a855f7?style=flat-square"> INTRODUCTION TO AGILE DEVELOPMENT AND SCRUM (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/08/2024-09/2024-a855f7?style=flat-square"> INTRODUCTION TO CLOUD COMPUTING (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/05/2024-06/2024-a855f7?style=flat-square"> INTRODUCTION TO DEVOPS (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/08/2023-09/2023-a855f7?style=flat-square"> FOUNDATIONS OF USER EXPERIENCE (UX) DESIGN (Coursera)</p>
+      <p><img src="https://img.shields.io/badge/03/2023-04/2023-a855f7?style=flat-square"> BECOME A WORDPRESS DEVELOPER (Udemy)</p>
+    </td>
+  </tr>
+</table>
     </tr>
   </table>
 </details>

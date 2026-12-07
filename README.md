@@ -11,8 +11,10 @@
   <a href="mailto:chughtai.hassan92@gmail.com">
     <img src="https://img.shields.io/badge/Email-chughtai.hassan92@gmail.com-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-   <a href="https://www.linkedin.com/in/hassan-junaid">
-  <img src="https://img.shields.io/badge/LinkedIn-Hassan_Junaid-06b6d4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
+  <a href="https://www.linkedin.com/in/hassan-junaid" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://img.shields.io/badge/LinkedIn-Hassan_Junaid-06b6d4?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1VjloMy40MTR2MS41NjFoLjA0OWMuNDc2LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjIgMi4wNjIgMCAxIDEgMC00LjEyNCAyLjA2MiAyLjA2MiAwIDAgMSAwIDQuMTI0ek03LjExOSAyMC40NTJIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=&logoColor=white"
+    alt="LinkedIn - Hassan Junaid">
   </a>
   <a href="tel:+923355141959">
     <img src="https://img.shields.io/badge/Phone-%2B92_335_5141959-eab308?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone">

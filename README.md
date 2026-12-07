@@ -11,11 +11,11 @@
   <a href="mailto:chughtai.hassan92@gmail.com">
     <img src="https://img.shields.io/badge/Email-chughtai.hassan92@gmail.com-a855f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://www.linkedin.com/in/hassan-junaid">
-    <img src="https://img.shields.io/badge/LinkedIn-Hassan_Junaid-06b6d4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+   <a href="https://www.linkedin.com/in/hassan-junaid">
+  <img src="https://img.shields.io/badge/LinkedIn-Hassan_Junaid-06b6d4?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn">
   </a>
   <a href="tel:+923355141959">
-    <img src="https://img.shields.io/badge/Phone-%2B92_335_5141959-eab308?style=for-the-badge&logo=whatsapp&logoColor=black" alt="Phone">
+    <img src="https://img.shields.io/badge/Phone-%2B92_335_5141959-eab308?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone">
   </a>
   <img src="https://img.shields.io/badge/Location-Islamabad,_Pakistan-ec4899?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
 </div>
